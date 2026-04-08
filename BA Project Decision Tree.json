@@ -1,0 +1,3180 @@
+{
+  "SilverDecisions": "1.2.1",
+  "buildTimestamp": 1652633388394,
+  "savetime": "2025-12-15T20:50:58.223Z",
+  "lng": "en",
+  "viewMode": "criterion1",
+  "rule": "expected-value-maximization",
+  "title": "",
+  "description": "",
+  "format": {
+    "locales": "en",
+    "payoff1": {
+      "style": "currency",
+      "currency": "USD",
+      "currencyDisplay": "symbol",
+      "minimumFractionDigits": 0,
+      "maximumFractionDigits": 2,
+      "useGrouping": true
+    },
+    "payoff2": {
+      "style": "decimal",
+      "currency": "USD",
+      "currencyDisplay": "symbol",
+      "minimumFractionDigits": 0,
+      "maximumFractionDigits": 2,
+      "useGrouping": true
+    },
+    "probability": {
+      "style": "decimal",
+      "minimumFractionDigits": 2,
+      "maximumFractionDigits": 3,
+      "useGrouping": true
+    }
+  },
+  "treeDesigner": {
+    "margin": {
+      "left": 25,
+      "right": 25,
+      "top": 25,
+      "bottom": 25
+    },
+    "scale": 1,
+    "lng": "en",
+    "layout": {
+      "type": "tree",
+      "nodeSize": 40,
+      "limitNodePositioning": true,
+      "limitTextPositioning": true,
+      "gridHeight": 95,
+      "gridWidth": 300,
+      "edgeSlantWidthMax": 20
+    },
+    "fontFamily": "sans-serif",
+    "fontSize": "12px",
+    "fontWeight": "normal",
+    "fontStyle": "normal",
+    "node": {
+      "strokeWidth": "1px",
+      "optimal": {
+        "stroke": "#006f00",
+        "strokeWidth": "1.5px"
+      },
+      "label": {
+        "fontSize": "1em",
+        "color": "black"
+      },
+      "payoff": {
+        "fontSize": "1em",
+        "color": "black",
+        "negativeColor": "#b60000"
+      },
+      "decision": {
+        "fill": "#ff7777",
+        "stroke": "#660000",
+        "selected": {
+          "fill": "#aa3333"
+        }
+      },
+      "chance": {
+        "fill": "#ffff44",
+        "stroke": "#666600",
+        "selected": {
+          "fill": "#aaaa00"
+        }
+      },
+      "terminal": {
+        "fill": "#44ff44",
+        "stroke": "black",
+        "selected": {
+          "fill": "#00aa00"
+        },
+        "payoff": {
+          "fontSize": "1em",
+          "color": "black",
+          "negativeColor": "#b60000"
+        }
+      }
+    },
+    "edge": {
+      "stroke": "#424242",
+      "strokeWidth": "1.5",
+      "optimal": {
+        "stroke": "#006f00",
+        "strokeWidth": "2.4"
+      },
+      "selected": {
+        "stroke": "#045ad1",
+        "strokeWidth": "3.5"
+      },
+      "label": {
+        "fontSize": "1em",
+        "color": "back"
+      },
+      "payoff": {
+        "fontSize": "1em",
+        "color": "black",
+        "negativeColor": "#b60000"
+      }
+    },
+    "probability": {
+      "fontSize": "1em",
+      "color": "#0000d7"
+    },
+    "title": {
+      "fontSize": "16px",
+      "fontWeight": "bold",
+      "fontStyle": "normal",
+      "color": "#000000",
+      "margin": {
+        "top": 15,
+        "bottom": 10
+      }
+    },
+    "description": {
+      "show": true,
+      "fontSize": "12px",
+      "fontWeight": "bold",
+      "fontStyle": "normal",
+      "color": "#000000",
+      "margin": {
+        "top": 5,
+        "bottom": 10
+      }
+    },
+    "readOnly": false,
+    "disableAnimations": false,
+    "forceFullEdgeRedraw": false,
+    "hideLabels": false,
+    "hidePayoffs": false,
+    "hideProbabilities": false,
+    "raw": false,
+    "preserveFoldingOfNestedSubtrees": true,
+    "payoffNames": [
+      null,
+      null
+    ],
+    "maxPayoffsToDisplay": 1
+  },
+  "data": {
+    "code": "",
+    "expressionScope": {},
+    "trees": [
+      {
+        "id": "3ee0022e-bed3-1242-3d4c-0fa38c570540",
+        "computed": {
+          "expected-value-maximization": {
+            "childrenPayoff": [
+              "46000"
+            ],
+            "payoff": [
+              "46000"
+            ],
+            "optimal": true
+          },
+          "expected-value-minimization": {
+            "childrenPayoff": [
+              "7000"
+            ],
+            "payoff": [
+              "7000"
+            ],
+            "optimal": true
+          },
+          "maxi-min": {
+            "childrenPayoff": [
+              "-10000"
+            ],
+            "payoff": [
+              "-10000"
+            ],
+            "optimal": true
+          },
+          "maxi-max": {
+            "childrenPayoff": [
+              "110000"
+            ],
+            "payoff": [
+              "110000"
+            ],
+            "optimal": true
+          },
+          "mini-min": {
+            "childrenPayoff": [
+              "-50000"
+            ],
+            "payoff": [
+              "-50000"
+            ],
+            "optimal": true
+          },
+          "mini-max": {
+            "childrenPayoff": [
+              "50000"
+            ],
+            "payoff": [
+              "50000"
+            ],
+            "optimal": true
+          },
+          "min-max": {
+            "childrenPayoff": [
+              "7000",
+              "0"
+            ],
+            "combinedPayoff": "-7000",
+            "payoff": [
+              "7000",
+              "0"
+            ],
+            "optimal": true
+          },
+          "max-min": {
+            "childrenPayoff": [
+              "46000",
+              "0"
+            ],
+            "combinedPayoff": "46000",
+            "payoff": [
+              "46000",
+              "0"
+            ],
+            "optimal": true
+          },
+          "min-min": {
+            "childrenPayoff": [
+              "7000",
+              "0"
+            ],
+            "combinedPayoff": "-7000",
+            "payoff": [
+              "7000",
+              "0"
+            ],
+            "optimal": true
+          },
+          "max-max": {
+            "childrenPayoff": [
+              "46000",
+              "0"
+            ],
+            "combinedPayoff": "46000",
+            "payoff": [
+              "46000",
+              "0"
+            ],
+            "optimal": true
+          }
+        },
+        "childEdges": [
+          {
+            "id": "16c77540-82ff-128d-afae-72f41812e4e9",
+            "computed": {
+              "payoff": [
+                "-100000",
+                "0"
+              ],
+              "expected-value-maximization": {
+                "probability": 1,
+                "optimal": true
+              },
+              "expected-value-minimization": {
+                "probability": 0,
+                "optimal": false
+              },
+              "maxi-min": {
+                "probability": 0,
+                "optimal": false
+              },
+              "maxi-max": {
+                "probability": 0,
+                "optimal": false
+              },
+              "mini-min": {
+                "probability": 1,
+                "optimal": true
+              },
+              "mini-max": {
+                "probability": 0,
+                "optimal": false
+              },
+              "min-max": {
+                "probability": 0,
+                "optimal": false
+              },
+              "max-min": {
+                "probability": 1,
+                "optimal": true
+              },
+              "min-min": {
+                "probability": 0,
+                "optimal": false
+              },
+              "max-max": {
+                "probability": 1,
+                "optimal": true
+              }
+            },
+            "name": "Outsource",
+            "payoff": [
+              "-100000",
+              0
+            ],
+            "childNode": {
+              "id": "f29f5d0c-5298-e515-f4af-5007d50b8852",
+              "computed": {
+                "expected-value-maximization": {
+                  "childrenPayoff": [
+                    "146000"
+                  ],
+                  "payoff": [
+                    "46000"
+                  ],
+                  "optimal": true
+                },
+                "expected-value-minimization": {
+                  "childrenPayoff": [
+                    "146000"
+                  ],
+                  "payoff": [
+                    "46000"
+                  ]
+                },
+                "maxi-min": {
+                  "childrenPayoff": [
+                    "50000"
+                  ],
+                  "payoff": [
+                    "-50000"
+                  ]
+                },
+                "maxi-max": {
+                  "childrenPayoff": [
+                    "200000"
+                  ],
+                  "payoff": [
+                    "100000"
+                  ]
+                },
+                "mini-min": {
+                  "childrenPayoff": [
+                    "50000"
+                  ],
+                  "payoff": [
+                    "-50000"
+                  ],
+                  "optimal": true
+                },
+                "mini-max": {
+                  "childrenPayoff": [
+                    "200000"
+                  ],
+                  "payoff": [
+                    "100000"
+                  ]
+                },
+                "min-max": {
+                  "childrenPayoff": [
+                    "146000",
+                    "0"
+                  ],
+                  "combinedPayoff": "-46000",
+                  "payoff": [
+                    "46000",
+                    "0"
+                  ]
+                },
+                "max-min": {
+                  "childrenPayoff": [
+                    "146000",
+                    "0"
+                  ],
+                  "combinedPayoff": "46000",
+                  "payoff": [
+                    "46000",
+                    "0"
+                  ],
+                  "optimal": true
+                },
+                "min-min": {
+                  "childrenPayoff": [
+                    "146000",
+                    "0"
+                  ],
+                  "combinedPayoff": "-46000",
+                  "payoff": [
+                    "46000",
+                    "0"
+                  ]
+                },
+                "max-max": {
+                  "childrenPayoff": [
+                    "146000",
+                    "0"
+                  ],
+                  "combinedPayoff": "46000",
+                  "payoff": [
+                    "46000",
+                    "0"
+                  ],
+                  "optimal": true
+                }
+              },
+              "childEdges": [
+                {
+                  "id": "dda67d5c-64a9-ccc4-e9e6-30ab82752767",
+                  "computed": {
+                    "payoff": [
+                      "200000",
+                      "0"
+                    ],
+                    "probability": "1/2",
+                    "expected-value-maximization": {
+                      "probability": "1/2",
+                      "optimal": true
+                    },
+                    "expected-value-minimization": {
+                      "probability": "1/2"
+                    },
+                    "maxi-min": {
+                      "probability": 0
+                    },
+                    "maxi-max": {
+                      "probability": 1
+                    },
+                    "mini-min": {
+                      "probability": 0,
+                      "optimal": false
+                    },
+                    "mini-max": {
+                      "probability": 1
+                    },
+                    "min-max": {
+                      "probability": "1/2"
+                    },
+                    "max-min": {
+                      "probability": "1/2",
+                      "optimal": true
+                    },
+                    "min-min": {
+                      "probability": "1/2"
+                    },
+                    "max-max": {
+                      "probability": "1/2",
+                      "optimal": true
+                    }
+                  },
+                  "name": "Strong Performance",
+                  "probability": "0.5",
+                  "payoff": [
+                    "200000",
+                    0
+                  ],
+                  "childNode": {
+                    "id": "1e501767-44c4-c392-dacb-881fa485ea0b",
+                    "computed": {
+                      "expected-value-maximization": {
+                        "aggregatedPayoff": [
+                          "100000"
+                        ],
+                        "probabilityToEnter": "1/2",
+                        "payoff": [
+                          "200000"
+                        ],
+                        "optimal": true
+                      },
+                      "expected-value-minimization": {
+                        "aggregatedPayoff": [
+                          "100000"
+                        ],
+                        "probabilityToEnter": 0,
+                        "payoff": [
+                          "200000"
+                        ]
+                      },
+                      "maxi-min": {
+                        "aggregatedPayoff": [
+                          "100000"
+                        ],
+                        "probabilityToEnter": 0,
+                        "payoff": [
+                          "200000"
+                        ]
+                      },
+                      "maxi-max": {
+                        "aggregatedPayoff": [
+                          "100000"
+                        ],
+                        "probabilityToEnter": 0,
+                        "payoff": [
+                          "200000"
+                        ]
+                      },
+                      "mini-min": {
+                        "aggregatedPayoff": [
+                          "100000"
+                        ],
+                        "probabilityToEnter": 0,
+                        "payoff": [
+                          "200000"
+                        ]
+                      },
+                      "mini-max": {
+                        "aggregatedPayoff": [
+                          "100000"
+                        ],
+                        "probabilityToEnter": 0,
+                        "payoff": [
+                          "200000"
+                        ]
+                      },
+                      "min-max": {
+                        "aggregatedPayoff": [
+                          "100000",
+                          "0"
+                        ],
+                        "probabilityToEnter": 0,
+                        "combinedPayoff": "-200000",
+                        "payoff": [
+                          "200000",
+                          "0"
+                        ]
+                      },
+                      "max-min": {
+                        "aggregatedPayoff": [
+                          "100000",
+                          "0"
+                        ],
+                        "probabilityToEnter": "1/2",
+                        "combinedPayoff": "200000",
+                        "payoff": [
+                          "200000",
+                          "0"
+                        ],
+                        "optimal": true
+                      },
+                      "min-min": {
+                        "aggregatedPayoff": [
+                          "100000",
+                          "0"
+                        ],
+                        "probabilityToEnter": 0,
+                        "combinedPayoff": "-200000",
+                        "payoff": [
+                          "200000",
+                          "0"
+                        ]
+                      },
+                      "max-max": {
+                        "aggregatedPayoff": [
+                          "100000",
+                          "0"
+                        ],
+                        "probabilityToEnter": "1/2",
+                        "combinedPayoff": "200000",
+                        "payoff": [
+                          "200000",
+                          "0"
+                        ],
+                        "optimal": true
+                      }
+                    },
+                    "childEdges": [],
+                    "name": "",
+                    "code": "",
+                    "expressionScope": {},
+                    "folded": false,
+                    "location": {
+                      "x": 620,
+                      "y": 20
+                    },
+                    "type": "terminal"
+                  }
+                },
+                {
+                  "id": "58e53e6d-b950-bfb8-4959-b465010a9734",
+                  "computed": {
+                    "payoff": [
+                      "120000",
+                      "0"
+                    ],
+                    "probability": "3/10",
+                    "expected-value-maximization": {
+                      "probability": "3/10",
+                      "optimal": true
+                    },
+                    "expected-value-minimization": {
+                      "probability": "3/10"
+                    },
+                    "maxi-min": {
+                      "probability": 0
+                    },
+                    "maxi-max": {
+                      "probability": 0
+                    },
+                    "mini-min": {
+                      "probability": 0,
+                      "optimal": false
+                    },
+                    "mini-max": {
+                      "probability": 0
+                    },
+                    "min-max": {
+                      "probability": "3/10"
+                    },
+                    "max-min": {
+                      "probability": "3/10",
+                      "optimal": true
+                    },
+                    "min-min": {
+                      "probability": "3/10"
+                    },
+                    "max-max": {
+                      "probability": "3/10",
+                      "optimal": true
+                    }
+                  },
+                  "name": "Average Performance",
+                  "probability": "0.3",
+                  "payoff": [
+                    "120000",
+                    0
+                  ],
+                  "childNode": {
+                    "id": "0abbbc7d-2f7a-95a2-68cd-59ad5c47cb41",
+                    "computed": {
+                      "expected-value-maximization": {
+                        "aggregatedPayoff": [
+                          "20000"
+                        ],
+                        "probabilityToEnter": "3/10",
+                        "payoff": [
+                          "120000"
+                        ],
+                        "optimal": true
+                      },
+                      "expected-value-minimization": {
+                        "aggregatedPayoff": [
+                          "20000"
+                        ],
+                        "probabilityToEnter": 0,
+                        "payoff": [
+                          "120000"
+                        ]
+                      },
+                      "maxi-min": {
+                        "aggregatedPayoff": [
+                          "20000"
+                        ],
+                        "probabilityToEnter": 0,
+                        "payoff": [
+                          "120000"
+                        ]
+                      },
+                      "maxi-max": {
+                        "aggregatedPayoff": [
+                          "20000"
+                        ],
+                        "probabilityToEnter": 0,
+                        "payoff": [
+                          "120000"
+                        ]
+                      },
+                      "mini-min": {
+                        "aggregatedPayoff": [
+                          "20000"
+                        ],
+                        "probabilityToEnter": 0,
+                        "payoff": [
+                          "120000"
+                        ]
+                      },
+                      "mini-max": {
+                        "aggregatedPayoff": [
+                          "20000"
+                        ],
+                        "probabilityToEnter": 0,
+                        "payoff": [
+                          "120000"
+                        ]
+                      },
+                      "min-max": {
+                        "aggregatedPayoff": [
+                          "20000",
+                          "0"
+                        ],
+                        "probabilityToEnter": 0,
+                        "combinedPayoff": "-120000",
+                        "payoff": [
+                          "120000",
+                          "0"
+                        ]
+                      },
+                      "max-min": {
+                        "aggregatedPayoff": [
+                          "20000",
+                          "0"
+                        ],
+                        "probabilityToEnter": "3/10",
+                        "combinedPayoff": "120000",
+                        "payoff": [
+                          "120000",
+                          "0"
+                        ],
+                        "optimal": true
+                      },
+                      "min-min": {
+                        "aggregatedPayoff": [
+                          "20000",
+                          "0"
+                        ],
+                        "probabilityToEnter": 0,
+                        "combinedPayoff": "-120000",
+                        "payoff": [
+                          "120000",
+                          "0"
+                        ]
+                      },
+                      "max-max": {
+                        "aggregatedPayoff": [
+                          "20000",
+                          "0"
+                        ],
+                        "probabilityToEnter": "3/10",
+                        "combinedPayoff": "120000",
+                        "payoff": [
+                          "120000",
+                          "0"
+                        ],
+                        "optimal": true
+                      }
+                    },
+                    "childEdges": [],
+                    "name": "",
+                    "code": "",
+                    "expressionScope": {},
+                    "folded": false,
+                    "location": {
+                      "x": 620,
+                      "y": 115
+                    },
+                    "type": "terminal"
+                  }
+                },
+                {
+                  "id": "df111eb7-78b4-0220-0590-70b5ef5b3c42",
+                  "computed": {
+                    "payoff": [
+                      "50000",
+                      "0"
+                    ],
+                    "probability": "1/5",
+                    "expected-value-maximization": {
+                      "probability": "1/5",
+                      "optimal": true
+                    },
+                    "expected-value-minimization": {
+                      "probability": "1/5"
+                    },
+                    "maxi-min": {
+                      "probability": 1
+                    },
+                    "maxi-max": {
+                      "probability": 0
+                    },
+                    "mini-min": {
+                      "probability": 1,
+                      "optimal": true
+                    },
+                    "mini-max": {
+                      "probability": 0
+                    },
+                    "min-max": {
+                      "probability": "1/5"
+                    },
+                    "max-min": {
+                      "probability": "1/5",
+                      "optimal": true
+                    },
+                    "min-min": {
+                      "probability": "1/5"
+                    },
+                    "max-max": {
+                      "probability": "1/5",
+                      "optimal": true
+                    }
+                  },
+                  "name": "Weak Performance",
+                  "probability": "#",
+                  "payoff": [
+                    "50000",
+                    0
+                  ],
+                  "childNode": {
+                    "id": "90e7182c-c312-7963-06f4-ee24351d17bc",
+                    "computed": {
+                      "expected-value-maximization": {
+                        "aggregatedPayoff": [
+                          "-50000"
+                        ],
+                        "probabilityToEnter": "1/5",
+                        "payoff": [
+                          "50000"
+                        ],
+                        "optimal": true
+                      },
+                      "expected-value-minimization": {
+                        "aggregatedPayoff": [
+                          "-50000"
+                        ],
+                        "probabilityToEnter": 0,
+                        "payoff": [
+                          "50000"
+                        ]
+                      },
+                      "maxi-min": {
+                        "aggregatedPayoff": [
+                          "-50000"
+                        ],
+                        "probabilityToEnter": 0,
+                        "payoff": [
+                          "50000"
+                        ]
+                      },
+                      "maxi-max": {
+                        "aggregatedPayoff": [
+                          "-50000"
+                        ],
+                        "probabilityToEnter": 0,
+                        "payoff": [
+                          "50000"
+                        ]
+                      },
+                      "mini-min": {
+                        "aggregatedPayoff": [
+                          "-50000"
+                        ],
+                        "probabilityToEnter": "1",
+                        "payoff": [
+                          "50000"
+                        ],
+                        "optimal": true
+                      },
+                      "mini-max": {
+                        "aggregatedPayoff": [
+                          "-50000"
+                        ],
+                        "probabilityToEnter": 0,
+                        "payoff": [
+                          "50000"
+                        ]
+                      },
+                      "min-max": {
+                        "aggregatedPayoff": [
+                          "-50000",
+                          "0"
+                        ],
+                        "probabilityToEnter": 0,
+                        "combinedPayoff": "-50000",
+                        "payoff": [
+                          "50000",
+                          "0"
+                        ]
+                      },
+                      "max-min": {
+                        "aggregatedPayoff": [
+                          "-50000",
+                          "0"
+                        ],
+                        "probabilityToEnter": "1/5",
+                        "combinedPayoff": "50000",
+                        "payoff": [
+                          "50000",
+                          "0"
+                        ],
+                        "optimal": true
+                      },
+                      "min-min": {
+                        "aggregatedPayoff": [
+                          "-50000",
+                          "0"
+                        ],
+                        "probabilityToEnter": 0,
+                        "combinedPayoff": "-50000",
+                        "payoff": [
+                          "50000",
+                          "0"
+                        ]
+                      },
+                      "max-max": {
+                        "aggregatedPayoff": [
+                          "-50000",
+                          "0"
+                        ],
+                        "probabilityToEnter": "1/5",
+                        "combinedPayoff": "50000",
+                        "payoff": [
+                          "50000",
+                          "0"
+                        ],
+                        "optimal": true
+                      }
+                    },
+                    "childEdges": [],
+                    "name": "",
+                    "code": "",
+                    "expressionScope": {},
+                    "folded": false,
+                    "location": {
+                      "x": 620,
+                      "y": 209.99999999999997
+                    },
+                    "type": "terminal"
+                  }
+                }
+              ],
+              "name": "",
+              "code": "",
+              "expressionScope": {},
+              "folded": false,
+              "location": {
+                "x": 320,
+                "y": 115
+              },
+              "type": "chance"
+            }
+          },
+          {
+            "id": "473962ea-b183-3fe1-a15b-6f2ac7913971",
+            "computed": {
+              "payoff": [
+                "-70000",
+                "0"
+              ],
+              "expected-value-maximization": {
+                "probability": 1,
+                "optimal": true
+              },
+              "expected-value-minimization": {
+                "probability": 1,
+                "optimal": true
+              },
+              "maxi-min": {
+                "probability": 1,
+                "optimal": true
+              },
+              "maxi-max": {
+                "probability": 1,
+                "optimal": true
+              },
+              "mini-min": {
+                "probability": 0,
+                "optimal": false
+              },
+              "mini-max": {
+                "probability": 1,
+                "optimal": true
+              },
+              "min-max": {
+                "probability": 1,
+                "optimal": true
+              },
+              "max-min": {
+                "probability": 1,
+                "optimal": true
+              },
+              "min-min": {
+                "probability": 1,
+                "optimal": true
+              },
+              "max-max": {
+                "probability": 1,
+                "optimal": true
+              }
+            },
+            "name": "In-house",
+            "payoff": [
+              "-70000",
+              0
+            ],
+            "childNode": {
+              "id": "a9339d85-16a7-748f-d669-a81e73ba7dc6",
+              "computed": {
+                "expected-value-maximization": {
+                  "childrenPayoff": [
+                    "116000"
+                  ],
+                  "payoff": [
+                    "46000"
+                  ],
+                  "optimal": true
+                },
+                "expected-value-minimization": {
+                  "childrenPayoff": [
+                    "77000"
+                  ],
+                  "payoff": [
+                    "7000"
+                  ],
+                  "optimal": true
+                },
+                "maxi-min": {
+                  "childrenPayoff": [
+                    "60000"
+                  ],
+                  "payoff": [
+                    "-10000"
+                  ],
+                  "optimal": true
+                },
+                "maxi-max": {
+                  "childrenPayoff": [
+                    "180000"
+                  ],
+                  "payoff": [
+                    "110000"
+                  ],
+                  "optimal": true
+                },
+                "mini-min": {
+                  "childrenPayoff": [
+                    "30000"
+                  ],
+                  "payoff": [
+                    "-40000"
+                  ]
+                },
+                "mini-max": {
+                  "childrenPayoff": [
+                    "120000"
+                  ],
+                  "payoff": [
+                    "50000"
+                  ],
+                  "optimal": true
+                },
+                "min-max": {
+                  "childrenPayoff": [
+                    "77000",
+                    "0"
+                  ],
+                  "combinedPayoff": "-7000",
+                  "payoff": [
+                    "7000",
+                    "0"
+                  ],
+                  "optimal": true
+                },
+                "max-min": {
+                  "childrenPayoff": [
+                    "116000",
+                    "0"
+                  ],
+                  "combinedPayoff": "46000",
+                  "payoff": [
+                    "46000",
+                    "0"
+                  ],
+                  "optimal": true
+                },
+                "min-min": {
+                  "childrenPayoff": [
+                    "77000",
+                    "0"
+                  ],
+                  "combinedPayoff": "-7000",
+                  "payoff": [
+                    "7000",
+                    "0"
+                  ],
+                  "optimal": true
+                },
+                "max-max": {
+                  "childrenPayoff": [
+                    "116000",
+                    "0"
+                  ],
+                  "combinedPayoff": "46000",
+                  "payoff": [
+                    "46000",
+                    "0"
+                  ],
+                  "optimal": true
+                }
+              },
+              "childEdges": [
+                {
+                  "id": "488bff85-caea-a00b-c1be-0db414b02dd8",
+                  "computed": {
+                    "payoff": [
+                      "0",
+                      "0"
+                    ],
+                    "probability": "3/10",
+                    "expected-value-maximization": {
+                      "probability": "3/10",
+                      "optimal": true
+                    },
+                    "expected-value-minimization": {
+                      "probability": "3/10",
+                      "optimal": true
+                    },
+                    "maxi-min": {
+                      "probability": 0,
+                      "optimal": false
+                    },
+                    "maxi-max": {
+                      "probability": 1,
+                      "optimal": true
+                    },
+                    "mini-min": {
+                      "probability": 0
+                    },
+                    "mini-max": {
+                      "probability": 1,
+                      "optimal": true
+                    },
+                    "min-max": {
+                      "probability": "3/10",
+                      "optimal": true
+                    },
+                    "max-min": {
+                      "probability": "3/10",
+                      "optimal": true
+                    },
+                    "min-min": {
+                      "probability": "3/10",
+                      "optimal": true
+                    },
+                    "max-max": {
+                      "probability": "3/10",
+                      "optimal": true
+                    }
+                  },
+                  "name": "High-skill hire",
+                  "probability": "0.3",
+                  "payoff": [
+                    "0",
+                    0
+                  ],
+                  "childNode": {
+                    "id": "2225467b-bdc2-6bdd-53b4-ebee9ea620c4",
+                    "computed": {
+                      "expected-value-maximization": {
+                        "childrenPayoff": [
+                          "180000"
+                        ],
+                        "payoff": [
+                          "180000"
+                        ],
+                        "optimal": true
+                      },
+                      "expected-value-minimization": {
+                        "childrenPayoff": [
+                          "120000"
+                        ],
+                        "payoff": [
+                          "120000"
+                        ],
+                        "optimal": true
+                      },
+                      "maxi-min": {
+                        "childrenPayoff": [
+                          "180000"
+                        ],
+                        "payoff": [
+                          "180000"
+                        ]
+                      },
+                      "maxi-max": {
+                        "childrenPayoff": [
+                          "180000"
+                        ],
+                        "payoff": [
+                          "180000"
+                        ],
+                        "optimal": true
+                      },
+                      "mini-min": {
+                        "childrenPayoff": [
+                          "120000"
+                        ],
+                        "payoff": [
+                          "120000"
+                        ]
+                      },
+                      "mini-max": {
+                        "childrenPayoff": [
+                          "120000"
+                        ],
+                        "payoff": [
+                          "120000"
+                        ],
+                        "optimal": true
+                      },
+                      "min-max": {
+                        "childrenPayoff": [
+                          "120000",
+                          "0"
+                        ],
+                        "combinedPayoff": "-120000",
+                        "payoff": [
+                          "120000",
+                          "0"
+                        ],
+                        "optimal": true
+                      },
+                      "max-min": {
+                        "childrenPayoff": [
+                          "180000",
+                          "0"
+                        ],
+                        "combinedPayoff": "180000",
+                        "payoff": [
+                          "180000",
+                          "0"
+                        ],
+                        "optimal": true
+                      },
+                      "min-min": {
+                        "childrenPayoff": [
+                          "120000",
+                          "0"
+                        ],
+                        "combinedPayoff": "-120000",
+                        "payoff": [
+                          "120000",
+                          "0"
+                        ],
+                        "optimal": true
+                      },
+                      "max-max": {
+                        "childrenPayoff": [
+                          "180000",
+                          "0"
+                        ],
+                        "combinedPayoff": "180000",
+                        "payoff": [
+                          "180000",
+                          "0"
+                        ],
+                        "optimal": true
+                      }
+                    },
+                    "childEdges": [
+                      {
+                        "id": "348ff4a4-7668-1236-9e82-7a303cd37cdc",
+                        "computed": {
+                          "payoff": [
+                            "150000",
+                            "0"
+                          ],
+                          "expected-value-maximization": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "expected-value-minimization": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "maxi-min": {
+                            "probability": 0
+                          },
+                          "maxi-max": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "mini-min": {
+                            "probability": 0
+                          },
+                          "mini-max": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "min-max": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "max-min": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "min-min": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "max-max": {
+                            "probability": 0,
+                            "optimal": false
+                          }
+                        },
+                        "name": "Tiktok-heavy",
+                        "payoff": [
+                          "150000",
+                          0
+                        ],
+                        "childNode": {
+                          "id": "f83eac5a-b0e2-f502-dbf7-344d5fd43678",
+                          "computed": {
+                            "expected-value-maximization": {
+                              "aggregatedPayoff": [
+                                "80000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "150000"
+                              ]
+                            },
+                            "expected-value-minimization": {
+                              "aggregatedPayoff": [
+                                "80000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "150000"
+                              ]
+                            },
+                            "maxi-min": {
+                              "aggregatedPayoff": [
+                                "80000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "150000"
+                              ]
+                            },
+                            "maxi-max": {
+                              "aggregatedPayoff": [
+                                "80000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "150000"
+                              ]
+                            },
+                            "mini-min": {
+                              "aggregatedPayoff": [
+                                "80000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "150000"
+                              ]
+                            },
+                            "mini-max": {
+                              "aggregatedPayoff": [
+                                "80000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "150000"
+                              ]
+                            },
+                            "min-max": {
+                              "aggregatedPayoff": [
+                                "80000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "-150000",
+                              "payoff": [
+                                "150000",
+                                "0"
+                              ]
+                            },
+                            "max-min": {
+                              "aggregatedPayoff": [
+                                "80000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "150000",
+                              "payoff": [
+                                "150000",
+                                "0"
+                              ]
+                            },
+                            "min-min": {
+                              "aggregatedPayoff": [
+                                "80000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "-150000",
+                              "payoff": [
+                                "150000",
+                                "0"
+                              ]
+                            },
+                            "max-max": {
+                              "aggregatedPayoff": [
+                                "80000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "150000",
+                              "payoff": [
+                                "150000",
+                                "0"
+                              ]
+                            }
+                          },
+                          "childEdges": [],
+                          "name": "",
+                          "code": "",
+                          "expressionScope": {},
+                          "folded": false,
+                          "location": {
+                            "x": 920,
+                            "y": 229
+                          },
+                          "type": "terminal"
+                        }
+                      },
+                      {
+                        "id": "e788ef39-aaf7-e43e-166b-3ba3e6690136",
+                        "computed": {
+                          "payoff": [
+                            "180000",
+                            "0"
+                          ],
+                          "expected-value-maximization": {
+                            "probability": 1,
+                            "optimal": true
+                          },
+                          "expected-value-minimization": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "maxi-min": {
+                            "probability": 1
+                          },
+                          "maxi-max": {
+                            "probability": 1,
+                            "optimal": true
+                          },
+                          "mini-min": {
+                            "probability": 0
+                          },
+                          "mini-max": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "min-max": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "max-min": {
+                            "probability": 1,
+                            "optimal": true
+                          },
+                          "min-min": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "max-max": {
+                            "probability": 1,
+                            "optimal": true
+                          }
+                        },
+                        "name": "Linkedin + Tiktok + Instagram",
+                        "payoff": [
+                          "180000",
+                          0
+                        ],
+                        "childNode": {
+                          "id": "74c59dae-30f2-4e57-3e31-11cac71ec19e",
+                          "computed": {
+                            "expected-value-maximization": {
+                              "aggregatedPayoff": [
+                                "110000"
+                              ],
+                              "probabilityToEnter": "3/10",
+                              "payoff": [
+                                "180000"
+                              ],
+                              "optimal": true
+                            },
+                            "expected-value-minimization": {
+                              "aggregatedPayoff": [
+                                "110000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "180000"
+                              ]
+                            },
+                            "maxi-min": {
+                              "aggregatedPayoff": [
+                                "110000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "180000"
+                              ]
+                            },
+                            "maxi-max": {
+                              "aggregatedPayoff": [
+                                "110000"
+                              ],
+                              "probabilityToEnter": "1",
+                              "payoff": [
+                                "180000"
+                              ],
+                              "optimal": true
+                            },
+                            "mini-min": {
+                              "aggregatedPayoff": [
+                                "110000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "180000"
+                              ]
+                            },
+                            "mini-max": {
+                              "aggregatedPayoff": [
+                                "110000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "180000"
+                              ]
+                            },
+                            "min-max": {
+                              "aggregatedPayoff": [
+                                "110000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "-180000",
+                              "payoff": [
+                                "180000",
+                                "0"
+                              ]
+                            },
+                            "max-min": {
+                              "aggregatedPayoff": [
+                                "110000",
+                                "0"
+                              ],
+                              "probabilityToEnter": "3/10",
+                              "combinedPayoff": "180000",
+                              "payoff": [
+                                "180000",
+                                "0"
+                              ],
+                              "optimal": true
+                            },
+                            "min-min": {
+                              "aggregatedPayoff": [
+                                "110000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "-180000",
+                              "payoff": [
+                                "180000",
+                                "0"
+                              ]
+                            },
+                            "max-max": {
+                              "aggregatedPayoff": [
+                                "110000",
+                                "0"
+                              ],
+                              "probabilityToEnter": "3/10",
+                              "combinedPayoff": "180000",
+                              "payoff": [
+                                "180000",
+                                "0"
+                              ],
+                              "optimal": true
+                            }
+                          },
+                          "childEdges": [],
+                          "name": "",
+                          "code": "",
+                          "expressionScope": {},
+                          "folded": false,
+                          "location": {
+                            "x": 920,
+                            "y": 324
+                          },
+                          "type": "terminal"
+                        }
+                      },
+                      {
+                        "id": "79a65320-6cfa-a00d-c0df-21f2b92f2cfc",
+                        "computed": {
+                          "payoff": [
+                            "120000",
+                            "0"
+                          ],
+                          "expected-value-maximization": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "expected-value-minimization": {
+                            "probability": 1,
+                            "optimal": true
+                          },
+                          "maxi-min": {
+                            "probability": 0
+                          },
+                          "maxi-max": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "mini-min": {
+                            "probability": 1
+                          },
+                          "mini-max": {
+                            "probability": 1,
+                            "optimal": true
+                          },
+                          "min-max": {
+                            "probability": 1,
+                            "optimal": true
+                          },
+                          "max-min": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "min-min": {
+                            "probability": 1,
+                            "optimal": true
+                          },
+                          "max-max": {
+                            "probability": 0,
+                            "optimal": false
+                          }
+                        },
+                        "name": "Linked-in heavy",
+                        "payoff": [
+                          "120000",
+                          0
+                        ],
+                        "childNode": {
+                          "id": "0f6eaf96-55a6-8b72-19b2-e7ee75cc9776",
+                          "computed": {
+                            "expected-value-maximization": {
+                              "aggregatedPayoff": [
+                                "50000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "120000"
+                              ]
+                            },
+                            "expected-value-minimization": {
+                              "aggregatedPayoff": [
+                                "50000"
+                              ],
+                              "probabilityToEnter": "3/10",
+                              "payoff": [
+                                "120000"
+                              ],
+                              "optimal": true
+                            },
+                            "maxi-min": {
+                              "aggregatedPayoff": [
+                                "50000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "120000"
+                              ]
+                            },
+                            "maxi-max": {
+                              "aggregatedPayoff": [
+                                "50000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "120000"
+                              ]
+                            },
+                            "mini-min": {
+                              "aggregatedPayoff": [
+                                "50000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "120000"
+                              ]
+                            },
+                            "mini-max": {
+                              "aggregatedPayoff": [
+                                "50000"
+                              ],
+                              "probabilityToEnter": "1",
+                              "payoff": [
+                                "120000"
+                              ],
+                              "optimal": true
+                            },
+                            "min-max": {
+                              "aggregatedPayoff": [
+                                "50000",
+                                "0"
+                              ],
+                              "probabilityToEnter": "3/10",
+                              "combinedPayoff": "-120000",
+                              "payoff": [
+                                "120000",
+                                "0"
+                              ],
+                              "optimal": true
+                            },
+                            "max-min": {
+                              "aggregatedPayoff": [
+                                "50000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "120000",
+                              "payoff": [
+                                "120000",
+                                "0"
+                              ]
+                            },
+                            "min-min": {
+                              "aggregatedPayoff": [
+                                "50000",
+                                "0"
+                              ],
+                              "probabilityToEnter": "3/10",
+                              "combinedPayoff": "-120000",
+                              "payoff": [
+                                "120000",
+                                "0"
+                              ],
+                              "optimal": true
+                            },
+                            "max-max": {
+                              "aggregatedPayoff": [
+                                "50000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "120000",
+                              "payoff": [
+                                "120000",
+                                "0"
+                              ]
+                            }
+                          },
+                          "childEdges": [],
+                          "name": "",
+                          "code": "",
+                          "expressionScope": {},
+                          "folded": false,
+                          "location": {
+                            "x": 920,
+                            "y": 419
+                          },
+                          "type": "terminal"
+                        }
+                      }
+                    ],
+                    "name": "",
+                    "code": "",
+                    "expressionScope": {},
+                    "folded": false,
+                    "location": {
+                      "x": 620,
+                      "y": 324
+                    },
+                    "type": "decision"
+                  }
+                },
+                {
+                  "id": "ccf30a3b-ee8a-516e-e9b1-846976aaf0b2",
+                  "computed": {
+                    "payoff": [
+                      "0",
+                      "0"
+                    ],
+                    "probability": "2/5",
+                    "expected-value-maximization": {
+                      "probability": "2/5",
+                      "optimal": true
+                    },
+                    "expected-value-minimization": {
+                      "probability": "2/5",
+                      "optimal": true
+                    },
+                    "maxi-min": {
+                      "probability": 0,
+                      "optimal": false
+                    },
+                    "maxi-max": {
+                      "probability": 0,
+                      "optimal": false
+                    },
+                    "mini-min": {
+                      "probability": 0
+                    },
+                    "mini-max": {
+                      "probability": 0,
+                      "optimal": false
+                    },
+                    "min-max": {
+                      "probability": "2/5",
+                      "optimal": true
+                    },
+                    "max-min": {
+                      "probability": "2/5",
+                      "optimal": true
+                    },
+                    "min-min": {
+                      "probability": "2/5",
+                      "optimal": true
+                    },
+                    "max-max": {
+                      "probability": "2/5",
+                      "optimal": true
+                    }
+                  },
+                  "name": "Medium-skill Hire",
+                  "probability": "0.4",
+                  "payoff": [
+                    0,
+                    0
+                  ],
+                  "childNode": {
+                    "id": "84749258-9072-1410-46ee-b7653284dbfc",
+                    "computed": {
+                      "expected-value-maximization": {
+                        "childrenPayoff": [
+                          "110000"
+                        ],
+                        "payoff": [
+                          "110000"
+                        ],
+                        "optimal": true
+                      },
+                      "expected-value-minimization": {
+                        "childrenPayoff": [
+                          "80000"
+                        ],
+                        "payoff": [
+                          "80000"
+                        ],
+                        "optimal": true
+                      },
+                      "maxi-min": {
+                        "childrenPayoff": [
+                          "110000"
+                        ],
+                        "payoff": [
+                          "110000"
+                        ]
+                      },
+                      "maxi-max": {
+                        "childrenPayoff": [
+                          "110000"
+                        ],
+                        "payoff": [
+                          "110000"
+                        ]
+                      },
+                      "mini-min": {
+                        "childrenPayoff": [
+                          "80000"
+                        ],
+                        "payoff": [
+                          "80000"
+                        ]
+                      },
+                      "mini-max": {
+                        "childrenPayoff": [
+                          "80000"
+                        ],
+                        "payoff": [
+                          "80000"
+                        ]
+                      },
+                      "min-max": {
+                        "childrenPayoff": [
+                          "80000",
+                          "0"
+                        ],
+                        "combinedPayoff": "-80000",
+                        "payoff": [
+                          "80000",
+                          "0"
+                        ],
+                        "optimal": true
+                      },
+                      "max-min": {
+                        "childrenPayoff": [
+                          "110000",
+                          "0"
+                        ],
+                        "combinedPayoff": "110000",
+                        "payoff": [
+                          "110000",
+                          "0"
+                        ],
+                        "optimal": true
+                      },
+                      "min-min": {
+                        "childrenPayoff": [
+                          "80000",
+                          "0"
+                        ],
+                        "combinedPayoff": "-80000",
+                        "payoff": [
+                          "80000",
+                          "0"
+                        ],
+                        "optimal": true
+                      },
+                      "max-max": {
+                        "childrenPayoff": [
+                          "110000",
+                          "0"
+                        ],
+                        "combinedPayoff": "110000",
+                        "payoff": [
+                          "110000",
+                          "0"
+                        ],
+                        "optimal": true
+                      }
+                    },
+                    "childEdges": [
+                      {
+                        "id": "f923c21b-b37f-796e-b506-e6b642a84051",
+                        "computed": {
+                          "payoff": [
+                            "100000",
+                            "0"
+                          ],
+                          "expected-value-maximization": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "expected-value-minimization": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "maxi-min": {
+                            "probability": 0
+                          },
+                          "maxi-max": {
+                            "probability": 0
+                          },
+                          "mini-min": {
+                            "probability": 0
+                          },
+                          "mini-max": {
+                            "probability": 0
+                          },
+                          "min-max": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "max-min": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "min-min": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "max-max": {
+                            "probability": 0,
+                            "optimal": false
+                          }
+                        },
+                        "name": "Tiktok-heavy",
+                        "payoff": [
+                          "100000",
+                          0
+                        ],
+                        "childNode": {
+                          "id": "b578b739-3406-f81f-9815-6e93aa14fcee",
+                          "computed": {
+                            "expected-value-maximization": {
+                              "aggregatedPayoff": [
+                                "30000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "100000"
+                              ]
+                            },
+                            "expected-value-minimization": {
+                              "aggregatedPayoff": [
+                                "30000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "100000"
+                              ]
+                            },
+                            "maxi-min": {
+                              "aggregatedPayoff": [
+                                "30000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "100000"
+                              ]
+                            },
+                            "maxi-max": {
+                              "aggregatedPayoff": [
+                                "30000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "100000"
+                              ]
+                            },
+                            "mini-min": {
+                              "aggregatedPayoff": [
+                                "30000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "100000"
+                              ]
+                            },
+                            "mini-max": {
+                              "aggregatedPayoff": [
+                                "30000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "100000"
+                              ]
+                            },
+                            "min-max": {
+                              "aggregatedPayoff": [
+                                "30000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "-100000",
+                              "payoff": [
+                                "100000",
+                                "0"
+                              ]
+                            },
+                            "max-min": {
+                              "aggregatedPayoff": [
+                                "30000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "100000",
+                              "payoff": [
+                                "100000",
+                                "0"
+                              ]
+                            },
+                            "min-min": {
+                              "aggregatedPayoff": [
+                                "30000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "-100000",
+                              "payoff": [
+                                "100000",
+                                "0"
+                              ]
+                            },
+                            "max-max": {
+                              "aggregatedPayoff": [
+                                "30000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "100000",
+                              "payoff": [
+                                "100000",
+                                "0"
+                              ]
+                            }
+                          },
+                          "childEdges": [],
+                          "name": "",
+                          "code": "",
+                          "expressionScope": {},
+                          "folded": false,
+                          "location": {
+                            "x": 920,
+                            "y": 533
+                          },
+                          "type": "terminal"
+                        }
+                      },
+                      {
+                        "id": "4690322a-fa19-4e44-98ff-2b8a367723e7",
+                        "computed": {
+                          "payoff": [
+                            "110000",
+                            "0"
+                          ],
+                          "expected-value-maximization": {
+                            "probability": 1,
+                            "optimal": true
+                          },
+                          "expected-value-minimization": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "maxi-min": {
+                            "probability": 1
+                          },
+                          "maxi-max": {
+                            "probability": 1
+                          },
+                          "mini-min": {
+                            "probability": 0
+                          },
+                          "mini-max": {
+                            "probability": 0
+                          },
+                          "min-max": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "max-min": {
+                            "probability": 1,
+                            "optimal": true
+                          },
+                          "min-min": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "max-max": {
+                            "probability": 1,
+                            "optimal": true
+                          }
+                        },
+                        "name": "Linkedin + Tiktok + Instagram",
+                        "payoff": [
+                          "110000",
+                          0
+                        ],
+                        "childNode": {
+                          "id": "a5795e6c-c8c3-2542-af63-e62cd5799f5f",
+                          "computed": {
+                            "expected-value-maximization": {
+                              "aggregatedPayoff": [
+                                "40000"
+                              ],
+                              "probabilityToEnter": "2/5",
+                              "payoff": [
+                                "110000"
+                              ],
+                              "optimal": true
+                            },
+                            "expected-value-minimization": {
+                              "aggregatedPayoff": [
+                                "40000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "110000"
+                              ]
+                            },
+                            "maxi-min": {
+                              "aggregatedPayoff": [
+                                "40000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "110000"
+                              ]
+                            },
+                            "maxi-max": {
+                              "aggregatedPayoff": [
+                                "40000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "110000"
+                              ]
+                            },
+                            "mini-min": {
+                              "aggregatedPayoff": [
+                                "40000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "110000"
+                              ]
+                            },
+                            "mini-max": {
+                              "aggregatedPayoff": [
+                                "40000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "110000"
+                              ]
+                            },
+                            "min-max": {
+                              "aggregatedPayoff": [
+                                "40000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "-110000",
+                              "payoff": [
+                                "110000",
+                                "0"
+                              ]
+                            },
+                            "max-min": {
+                              "aggregatedPayoff": [
+                                "40000",
+                                "0"
+                              ],
+                              "probabilityToEnter": "2/5",
+                              "combinedPayoff": "110000",
+                              "payoff": [
+                                "110000",
+                                "0"
+                              ],
+                              "optimal": true
+                            },
+                            "min-min": {
+                              "aggregatedPayoff": [
+                                "40000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "-110000",
+                              "payoff": [
+                                "110000",
+                                "0"
+                              ]
+                            },
+                            "max-max": {
+                              "aggregatedPayoff": [
+                                "40000",
+                                "0"
+                              ],
+                              "probabilityToEnter": "2/5",
+                              "combinedPayoff": "110000",
+                              "payoff": [
+                                "110000",
+                                "0"
+                              ],
+                              "optimal": true
+                            }
+                          },
+                          "childEdges": [],
+                          "name": "",
+                          "code": "",
+                          "expressionScope": {},
+                          "folded": false,
+                          "location": {
+                            "x": 920,
+                            "y": 628
+                          },
+                          "type": "terminal"
+                        }
+                      },
+                      {
+                        "id": "2a760aac-40be-243f-4d83-8ac2012a8562",
+                        "computed": {
+                          "payoff": [
+                            "80000",
+                            "0"
+                          ],
+                          "expected-value-maximization": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "expected-value-minimization": {
+                            "probability": 1,
+                            "optimal": true
+                          },
+                          "maxi-min": {
+                            "probability": 0
+                          },
+                          "maxi-max": {
+                            "probability": 0
+                          },
+                          "mini-min": {
+                            "probability": 1
+                          },
+                          "mini-max": {
+                            "probability": 1
+                          },
+                          "min-max": {
+                            "probability": 1,
+                            "optimal": true
+                          },
+                          "max-min": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "min-min": {
+                            "probability": 1,
+                            "optimal": true
+                          },
+                          "max-max": {
+                            "probability": 0,
+                            "optimal": false
+                          }
+                        },
+                        "name": "Linked-in heavy",
+                        "payoff": [
+                          "80000",
+                          0
+                        ],
+                        "childNode": {
+                          "id": "a3966cce-7306-f3eb-6770-da525a1fefdb",
+                          "computed": {
+                            "expected-value-maximization": {
+                              "aggregatedPayoff": [
+                                "10000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "80000"
+                              ]
+                            },
+                            "expected-value-minimization": {
+                              "aggregatedPayoff": [
+                                "10000"
+                              ],
+                              "probabilityToEnter": "2/5",
+                              "payoff": [
+                                "80000"
+                              ],
+                              "optimal": true
+                            },
+                            "maxi-min": {
+                              "aggregatedPayoff": [
+                                "10000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "80000"
+                              ]
+                            },
+                            "maxi-max": {
+                              "aggregatedPayoff": [
+                                "10000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "80000"
+                              ]
+                            },
+                            "mini-min": {
+                              "aggregatedPayoff": [
+                                "10000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "80000"
+                              ]
+                            },
+                            "mini-max": {
+                              "aggregatedPayoff": [
+                                "10000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "80000"
+                              ]
+                            },
+                            "min-max": {
+                              "aggregatedPayoff": [
+                                "10000",
+                                "0"
+                              ],
+                              "probabilityToEnter": "2/5",
+                              "combinedPayoff": "-80000",
+                              "payoff": [
+                                "80000",
+                                "0"
+                              ],
+                              "optimal": true
+                            },
+                            "max-min": {
+                              "aggregatedPayoff": [
+                                "10000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "80000",
+                              "payoff": [
+                                "80000",
+                                "0"
+                              ]
+                            },
+                            "min-min": {
+                              "aggregatedPayoff": [
+                                "10000",
+                                "0"
+                              ],
+                              "probabilityToEnter": "2/5",
+                              "combinedPayoff": "-80000",
+                              "payoff": [
+                                "80000",
+                                "0"
+                              ],
+                              "optimal": true
+                            },
+                            "max-max": {
+                              "aggregatedPayoff": [
+                                "10000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "80000",
+                              "payoff": [
+                                "80000",
+                                "0"
+                              ]
+                            }
+                          },
+                          "childEdges": [],
+                          "name": "",
+                          "code": "",
+                          "expressionScope": {},
+                          "folded": false,
+                          "location": {
+                            "x": 920,
+                            "y": 723
+                          },
+                          "type": "terminal"
+                        }
+                      }
+                    ],
+                    "name": "",
+                    "code": "",
+                    "expressionScope": {},
+                    "folded": false,
+                    "location": {
+                      "x": 620,
+                      "y": 628
+                    },
+                    "type": "decision"
+                  }
+                },
+                {
+                  "id": "e73a7d0a-def5-f7cf-f21a-88ba4aa22249",
+                  "computed": {
+                    "payoff": [
+                      "0",
+                      "0"
+                    ],
+                    "probability": "3/10",
+                    "expected-value-maximization": {
+                      "probability": "3/10",
+                      "optimal": true
+                    },
+                    "expected-value-minimization": {
+                      "probability": "3/10",
+                      "optimal": true
+                    },
+                    "maxi-min": {
+                      "probability": 1,
+                      "optimal": true
+                    },
+                    "maxi-max": {
+                      "probability": 0,
+                      "optimal": false
+                    },
+                    "mini-min": {
+                      "probability": 1
+                    },
+                    "mini-max": {
+                      "probability": 0,
+                      "optimal": false
+                    },
+                    "min-max": {
+                      "probability": "3/10",
+                      "optimal": true
+                    },
+                    "max-min": {
+                      "probability": "3/10",
+                      "optimal": true
+                    },
+                    "min-min": {
+                      "probability": "3/10",
+                      "optimal": true
+                    },
+                    "max-max": {
+                      "probability": "3/10",
+                      "optimal": true
+                    }
+                  },
+                  "name": "Poor-hire",
+                  "probability": "#",
+                  "payoff": [
+                    0,
+                    0
+                  ],
+                  "childNode": {
+                    "id": "389bcb33-adfb-a25a-38f3-b497ad6ae0ce",
+                    "computed": {
+                      "expected-value-maximization": {
+                        "childrenPayoff": [
+                          "60000"
+                        ],
+                        "payoff": [
+                          "60000"
+                        ],
+                        "optimal": true
+                      },
+                      "expected-value-minimization": {
+                        "childrenPayoff": [
+                          "30000"
+                        ],
+                        "payoff": [
+                          "30000"
+                        ],
+                        "optimal": true
+                      },
+                      "maxi-min": {
+                        "childrenPayoff": [
+                          "60000"
+                        ],
+                        "payoff": [
+                          "60000"
+                        ],
+                        "optimal": true
+                      },
+                      "maxi-max": {
+                        "childrenPayoff": [
+                          "60000"
+                        ],
+                        "payoff": [
+                          "60000"
+                        ]
+                      },
+                      "mini-min": {
+                        "childrenPayoff": [
+                          "30000"
+                        ],
+                        "payoff": [
+                          "30000"
+                        ]
+                      },
+                      "mini-max": {
+                        "childrenPayoff": [
+                          "30000"
+                        ],
+                        "payoff": [
+                          "30000"
+                        ]
+                      },
+                      "min-max": {
+                        "childrenPayoff": [
+                          "30000",
+                          "0"
+                        ],
+                        "combinedPayoff": "-30000",
+                        "payoff": [
+                          "30000",
+                          "0"
+                        ],
+                        "optimal": true
+                      },
+                      "max-min": {
+                        "childrenPayoff": [
+                          "60000",
+                          "0"
+                        ],
+                        "combinedPayoff": "60000",
+                        "payoff": [
+                          "60000",
+                          "0"
+                        ],
+                        "optimal": true
+                      },
+                      "min-min": {
+                        "childrenPayoff": [
+                          "30000",
+                          "0"
+                        ],
+                        "combinedPayoff": "-30000",
+                        "payoff": [
+                          "30000",
+                          "0"
+                        ],
+                        "optimal": true
+                      },
+                      "max-max": {
+                        "childrenPayoff": [
+                          "60000",
+                          "0"
+                        ],
+                        "combinedPayoff": "60000",
+                        "payoff": [
+                          "60000",
+                          "0"
+                        ],
+                        "optimal": true
+                      }
+                    },
+                    "childEdges": [
+                      {
+                        "id": "a46818ae-0c50-4488-30f1-b09f224c860b",
+                        "computed": {
+                          "payoff": [
+                            "50000",
+                            "0"
+                          ],
+                          "expected-value-maximization": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "expected-value-minimization": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "maxi-min": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "maxi-max": {
+                            "probability": 0
+                          },
+                          "mini-min": {
+                            "probability": 0
+                          },
+                          "mini-max": {
+                            "probability": 0
+                          },
+                          "min-max": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "max-min": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "min-min": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "max-max": {
+                            "probability": 0,
+                            "optimal": false
+                          }
+                        },
+                        "name": "Tiktok-heavy",
+                        "payoff": [
+                          "50000",
+                          0
+                        ],
+                        "childNode": {
+                          "id": "1a56b23c-8c85-59be-158d-70c31cb55090",
+                          "computed": {
+                            "expected-value-maximization": {
+                              "aggregatedPayoff": [
+                                "-20000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "50000"
+                              ]
+                            },
+                            "expected-value-minimization": {
+                              "aggregatedPayoff": [
+                                "-20000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "50000"
+                              ]
+                            },
+                            "maxi-min": {
+                              "aggregatedPayoff": [
+                                "-20000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "50000"
+                              ]
+                            },
+                            "maxi-max": {
+                              "aggregatedPayoff": [
+                                "-20000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "50000"
+                              ]
+                            },
+                            "mini-min": {
+                              "aggregatedPayoff": [
+                                "-20000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "50000"
+                              ]
+                            },
+                            "mini-max": {
+                              "aggregatedPayoff": [
+                                "-20000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "50000"
+                              ]
+                            },
+                            "min-max": {
+                              "aggregatedPayoff": [
+                                "-20000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "-50000",
+                              "payoff": [
+                                "50000",
+                                "0"
+                              ]
+                            },
+                            "max-min": {
+                              "aggregatedPayoff": [
+                                "-20000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "50000",
+                              "payoff": [
+                                "50000",
+                                "0"
+                              ]
+                            },
+                            "min-min": {
+                              "aggregatedPayoff": [
+                                "-20000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "-50000",
+                              "payoff": [
+                                "50000",
+                                "0"
+                              ]
+                            },
+                            "max-max": {
+                              "aggregatedPayoff": [
+                                "-20000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "50000",
+                              "payoff": [
+                                "50000",
+                                "0"
+                              ]
+                            }
+                          },
+                          "childEdges": [],
+                          "name": "",
+                          "code": "",
+                          "expressionScope": {},
+                          "folded": false,
+                          "location": {
+                            "x": 920,
+                            "y": 837
+                          },
+                          "type": "terminal"
+                        }
+                      },
+                      {
+                        "id": "95862763-6968-955c-ae20-3018fb2d99c3",
+                        "computed": {
+                          "payoff": [
+                            "60000",
+                            "0"
+                          ],
+                          "expected-value-maximization": {
+                            "probability": 1,
+                            "optimal": true
+                          },
+                          "expected-value-minimization": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "maxi-min": {
+                            "probability": 1,
+                            "optimal": true
+                          },
+                          "maxi-max": {
+                            "probability": 1
+                          },
+                          "mini-min": {
+                            "probability": 0
+                          },
+                          "mini-max": {
+                            "probability": 0
+                          },
+                          "min-max": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "max-min": {
+                            "probability": 1,
+                            "optimal": true
+                          },
+                          "min-min": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "max-max": {
+                            "probability": 1,
+                            "optimal": true
+                          }
+                        },
+                        "name": "Linkedin + Tiktok + Instagram",
+                        "payoff": [
+                          "60000",
+                          0
+                        ],
+                        "childNode": {
+                          "id": "34914f9f-bf9c-5e46-eb36-58cd8d1f99b8",
+                          "computed": {
+                            "expected-value-maximization": {
+                              "aggregatedPayoff": [
+                                "-10000"
+                              ],
+                              "probabilityToEnter": "3/10",
+                              "payoff": [
+                                "60000"
+                              ],
+                              "optimal": true
+                            },
+                            "expected-value-minimization": {
+                              "aggregatedPayoff": [
+                                "-10000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "60000"
+                              ]
+                            },
+                            "maxi-min": {
+                              "aggregatedPayoff": [
+                                "-10000"
+                              ],
+                              "probabilityToEnter": "1",
+                              "payoff": [
+                                "60000"
+                              ],
+                              "optimal": true
+                            },
+                            "maxi-max": {
+                              "aggregatedPayoff": [
+                                "-10000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "60000"
+                              ]
+                            },
+                            "mini-min": {
+                              "aggregatedPayoff": [
+                                "-10000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "60000"
+                              ]
+                            },
+                            "mini-max": {
+                              "aggregatedPayoff": [
+                                "-10000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "60000"
+                              ]
+                            },
+                            "min-max": {
+                              "aggregatedPayoff": [
+                                "-10000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "-60000",
+                              "payoff": [
+                                "60000",
+                                "0"
+                              ]
+                            },
+                            "max-min": {
+                              "aggregatedPayoff": [
+                                "-10000",
+                                "0"
+                              ],
+                              "probabilityToEnter": "3/10",
+                              "combinedPayoff": "60000",
+                              "payoff": [
+                                "60000",
+                                "0"
+                              ],
+                              "optimal": true
+                            },
+                            "min-min": {
+                              "aggregatedPayoff": [
+                                "-10000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "-60000",
+                              "payoff": [
+                                "60000",
+                                "0"
+                              ]
+                            },
+                            "max-max": {
+                              "aggregatedPayoff": [
+                                "-10000",
+                                "0"
+                              ],
+                              "probabilityToEnter": "3/10",
+                              "combinedPayoff": "60000",
+                              "payoff": [
+                                "60000",
+                                "0"
+                              ],
+                              "optimal": true
+                            }
+                          },
+                          "childEdges": [],
+                          "name": "",
+                          "code": "",
+                          "expressionScope": {},
+                          "folded": false,
+                          "location": {
+                            "x": 920,
+                            "y": 932
+                          },
+                          "type": "terminal"
+                        }
+                      },
+                      {
+                        "id": "299bf37d-3ff7-cbc9-1f11-1287339dd23f",
+                        "computed": {
+                          "payoff": [
+                            "30000",
+                            "0"
+                          ],
+                          "expected-value-maximization": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "expected-value-minimization": {
+                            "probability": 1,
+                            "optimal": true
+                          },
+                          "maxi-min": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "maxi-max": {
+                            "probability": 0
+                          },
+                          "mini-min": {
+                            "probability": 1
+                          },
+                          "mini-max": {
+                            "probability": 1
+                          },
+                          "min-max": {
+                            "probability": 1,
+                            "optimal": true
+                          },
+                          "max-min": {
+                            "probability": 0,
+                            "optimal": false
+                          },
+                          "min-min": {
+                            "probability": 1,
+                            "optimal": true
+                          },
+                          "max-max": {
+                            "probability": 0,
+                            "optimal": false
+                          }
+                        },
+                        "name": "Linked-in heavy",
+                        "payoff": [
+                          "30000",
+                          0
+                        ],
+                        "childNode": {
+                          "id": "1c89f1a8-a2c5-7ec2-4c85-788417dbcf34",
+                          "computed": {
+                            "expected-value-maximization": {
+                              "aggregatedPayoff": [
+                                "-40000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "30000"
+                              ]
+                            },
+                            "expected-value-minimization": {
+                              "aggregatedPayoff": [
+                                "-40000"
+                              ],
+                              "probabilityToEnter": "3/10",
+                              "payoff": [
+                                "30000"
+                              ],
+                              "optimal": true
+                            },
+                            "maxi-min": {
+                              "aggregatedPayoff": [
+                                "-40000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "30000"
+                              ]
+                            },
+                            "maxi-max": {
+                              "aggregatedPayoff": [
+                                "-40000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "30000"
+                              ]
+                            },
+                            "mini-min": {
+                              "aggregatedPayoff": [
+                                "-40000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "30000"
+                              ]
+                            },
+                            "mini-max": {
+                              "aggregatedPayoff": [
+                                "-40000"
+                              ],
+                              "probabilityToEnter": 0,
+                              "payoff": [
+                                "30000"
+                              ]
+                            },
+                            "min-max": {
+                              "aggregatedPayoff": [
+                                "-40000",
+                                "0"
+                              ],
+                              "probabilityToEnter": "3/10",
+                              "combinedPayoff": "-30000",
+                              "payoff": [
+                                "30000",
+                                "0"
+                              ],
+                              "optimal": true
+                            },
+                            "max-min": {
+                              "aggregatedPayoff": [
+                                "-40000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "30000",
+                              "payoff": [
+                                "30000",
+                                "0"
+                              ]
+                            },
+                            "min-min": {
+                              "aggregatedPayoff": [
+                                "-40000",
+                                "0"
+                              ],
+                              "probabilityToEnter": "3/10",
+                              "combinedPayoff": "-30000",
+                              "payoff": [
+                                "30000",
+                                "0"
+                              ],
+                              "optimal": true
+                            },
+                            "max-max": {
+                              "aggregatedPayoff": [
+                                "-40000",
+                                "0"
+                              ],
+                              "probabilityToEnter": 0,
+                              "combinedPayoff": "30000",
+                              "payoff": [
+                                "30000",
+                                "0"
+                              ]
+                            }
+                          },
+                          "childEdges": [],
+                          "name": "",
+                          "code": "",
+                          "expressionScope": {},
+                          "folded": false,
+                          "location": {
+                            "x": 920,
+                            "y": 1027
+                          },
+                          "type": "terminal"
+                        }
+                      }
+                    ],
+                    "name": "",
+                    "code": "",
+                    "expressionScope": {},
+                    "folded": false,
+                    "location": {
+                      "x": 620,
+                      "y": 932
+                    },
+                    "type": "decision"
+                  }
+                }
+              ],
+              "name": "",
+              "code": "",
+              "expressionScope": {},
+              "folded": false,
+              "location": {
+                "x": 320,
+                "y": 628
+              },
+              "type": "chance"
+            }
+          }
+        ],
+        "name": "",
+        "code": "",
+        "expressionScope": {},
+        "folded": false,
+        "location": {
+          "x": 20,
+          "y": 371.5
+        },
+        "type": "decision"
+      }
+    ],
+    "texts": [],
+    "payoffNames": [],
+    "defaultCriterion1Weight": 1,
+    "weightLowerBound": 0,
+    "weightUpperBound": "Infinity"
+  },
+  "sensitivityAnalysis": {}
+}
