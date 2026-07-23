@@ -1,4 +1,4 @@
-# MirWork Marketing Analytics — Budget Optimization & Decision Analysis
+# Marketing Analytics — Budget Optimization & Decision Analysis for a start up 
 
 **Tools:** Excel Solver, Decision Tree Analysis, Linear Programming  
 **Context:** Graduate coursework — Johns Hopkins Carey Business School  
